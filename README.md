@@ -28,9 +28,16 @@ All codes are available in French (language we used) and in English. Language is
 
  - [ComparaisonModelesFR](ComparaisonModelesFR.ipynb) / [ModelsComparisonEN](ModelsComparisonEN.ipynb) : comparison between the four models
 
+ - You'll also find notebooks to test each model analysis on smaller samples (eg : [AnalyseModeleA300FR](AnalyseModeleA300FR.ipynb) / [ AnalysisModelA300EN]( AnalysisModelA300EN.ipynb))
+
  - [FigurePNASFR](FigurePNASFR.ipynb) / [FigurePNASEN](FigurePNASEN.ipynb) : figure used in the PNAS formated paper
 
- - You'll also find notebooks to test each model analysis on smaller samples (eg : [AnalyseModeleA300FR](AnalyseModeleA300FR.ipynb) / [ AnalysisModelA300EN]( AnalysisModelA300EN.ipynb))
+ - [Prediction_RegressionFR](Prediction_RegressionFR.ipynb) / [Prediction_RegressionEN](Prediction_RegressionEN.ipynb) : linear, LASSO, Ridge and ordinal logistic regressions
+
+ - [Prediction_LightGBM_FR](Prediction_LightGBM_FR.ipynb) / [Prediction_LightGBM_EN](Prediction_LightGBM_EN.ipynb) : LightLGM model
+
+ - [Prediction_LightGBM_RepresentationsFR](Prediction_LightGBM_RepresentationsFR.ipynb) / [Prediction_LightGBM_RepresentationsEN](Prediction_LightGBM_RepresentationsEN.ipynb) : comparison of four text representations with the same LightGBM model
+
 
 All data computed during each step of the analysis are available in the Data folder
 
@@ -55,7 +62,7 @@ You'll have to run the codes in the following order :
   Step 4 :[4_ScorePonderationFR](4_ScorePonderationFR.ipynb) or  [4_WeightScoresEN](4_WeightScoresEN.ipynb)
 
      
-- ### Data analysis:
+- ### Descriptive analysis:
   Run those 4 notebooks in whatever order suits you better:
 
   [AnalyseModeleATotalFR](AnalyseModeleATotalFR.ipynb) / [ AnalysisModelATotalEN]( AnalysisModelATotalEN.ipynb)
@@ -67,6 +74,17 @@ You'll have to run the codes in the following order :
   [AnalyseModeleDTotalFR](AnalyseModeleDTotalFR.ipynb) / [AnalysisModelDTotalEN](AnalysisModelDTotalEN.ipynb)
   
   Then, run this final notebook to get the comparison between the models : [ComparaisonModelesFR](ComparaisonModelesFR.ipynb) / [ModelsComparisonEN](ModelsComparisonEN.ipynb)
+
+
+  - ### Prediction:
+    Run those 4 notebooks in whatever order suits you better:
+
+  [Prediction_RegressionFR](Prediction_RegressionFR.ipynb) / [Prediction_RegressionEN](Prediction_RegressionEN.ipynb)
+
+  [Prediction_LightGBM_FR](Prediction_LightGBM_FR.ipynb) / [Prediction_LightGBM_EN](Prediction_LightGBM_EN.ipynb)
+
+  [Prediction_LightGBM_RepresentationsFR](Prediction_LightGBM_RepresentationsFR.ipynb) / [Prediction_LightGBM_RepresentationsEN](Prediction_LightGBM_RepresentationsEN.ipynb)
+
 
 ## Notes 
 The results of the paper rely on data collected on 2026-09-07. Camptocamp keeps evolving, so running the scraping again will return a different dataset. To reproduce the paper exactly, start from Step 1 with the data provided in the Data folder.
