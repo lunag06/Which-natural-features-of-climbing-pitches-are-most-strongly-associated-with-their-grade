@@ -30,7 +30,7 @@ All codes are available in French (language we used) and in English. Language is
 
  - You'll also find notebooks to test each model analysis on smaller samples (eg : [AnalyseModeleA300FR](AnalyseModeleA300FR.ipynb) / [ AnalysisModelA300EN]( AnalysisModelA300EN.ipynb))
 
- - [FigurePNASFR](FigurePNASFR.ipynb) / [FigurePNASEN](FigurePNASEN.ipynb) : figure used in the PNAS formated paper
+ - [FigurePNASFR](FigurePNASFR.ipynb) / [FigurePNASEN](FigurePNASEN.ipynb) : figure used in the PNAS formated paper(warning: it has to be in the same folder as th notebooks of the descriptive analysis, as done here)
 
  - [Prediction_RegressionFR](Prediction_RegressionFR.ipynb) / [Prediction_RegressionEN](Prediction_RegressionEN.ipynb) : linear, LASSO, Ridge and ordinal logistic regressions
 
@@ -76,8 +76,8 @@ You'll have to run the codes in the following order :
   Then, run this final notebook to get the comparison between the models : [ComparaisonModelesFR](ComparaisonModelesFR.ipynb) / [ModelsComparisonEN](ModelsComparisonEN.ipynb)
 
 
-  - ### Prediction:
-    Run those 4 notebooks in whatever order suits you better:
+- ### Prediction:
+  Run those 4 notebooks in whatever order suits you better:
 
   [Prediction_RegressionFR](Prediction_RegressionFR.ipynb) / [Prediction_RegressionEN](Prediction_RegressionEN.ipynb)
 
